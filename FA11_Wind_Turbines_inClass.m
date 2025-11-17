@@ -21,7 +21,7 @@ cumulative_time = 0; % Initialize the current time
 cumulative_energy=0; % Stores all energy gathered
 
 count=1; %Counter used for building arrays. 
-while(cumulative_time<=10) %Runs for 10 seconds
+while(cumulative_time<=20) %Runs for 10 seconds
     tic %Starts a timer
     [volt,amp]=GeneratorSensor_fast(ina219_device); %Gets the voltage and amperage from sensor
     time_step_size=toc; %stops the timer and stores in variable. Here we assue that the the sensor passing us data takes way longer than the rest of the loop. 
